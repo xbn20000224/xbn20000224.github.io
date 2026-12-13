@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 90" fill="none">
+  <defs>
+    <linearGradient id="wave">
+      <stop stop-color="#83afff" stop-opacity="0"/>
+      <stop offset=".28" stop-color="#6698ff" stop-opacity=".68"/>
+      <stop offset=".62" stop-color="#2d68ee" stop-opacity=".84"/>
+      <stop offset=".84" stop-color="#24aeec" stop-opacity=".76"/>
+      <stop offset="1" stop-color="#24aeec" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r=".8" fill="#7b9edc"/>
+    </pattern>
+    <radialGradient id="fade">
+      <stop stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="field">
+      <ellipse cx="229" cy="45" rx="218" ry="52" fill="url(#fade)"/>
+    </mask>
+  </defs>
+  <path fill="url(#dots)" mask="url(#field)" opacity=".72" d="M0 0h420v90H0z"/>
+  <g stroke="url(#wave)" stroke-width=".9">
+    <path d="M0 53C91 53 104 4 171 42S262 95 321 40Q371 -2 420 34"/>
+    <path d="M0 52C91 51 106 8 173 41S264 90 323 40Q373 2 420 36"/>
+    <path d="M0 51C91 49 108 12 175 40S266 85 325 40Q375 6 420 38"/>
+    <path d="M0 50C91 47 110 16 177 39S268 80 327 40Q377 10 420 40"/>
+    <path d="M0 49C91 45 112 20 179 38S270 75 329 40Q379 14 420 42"/>
+    <path d="M0 48C91 43 114 24 181 37S272 70 331 40Q381 18 420 44"/>
+    <path d="M0 47C91 41 116 28 183 36S274 65 333 40Q383 22 420 46"/>
+    <path d="M0 46C91 39 118 32 185 35S276 60 335 40Q385 26 420 48"/>
+    <path d="M0 45C91 37 120 36 187 34S278 55 337 40Q387 30 420 50"/>
+    <path d="M0 44C91 35 122 40 189 33S280 50 339 40Q389 34 420 52"/>
+    <path d="M0 43C91 33 124 44 191 32S282 45 341 40Q391 38 420 54"/>
+    <path d="M0 42C91 31 126 48 193 31S284 40 343 40Q393 42 420 56"/>
+    <path d="M0 41C91 29 128 52 195 30S286 35 345 40Q395 46 420 58"/>
+    <path d="M0 40C91 27 130 56 197 29S288 30 347 40Q397 50 420 60"/>
+    <path d="M0 39C91 25 132 60 199 28S290 25 349 40Q399 54 420 62"/>
+    <path d="M0 38C91 23 134 64 201 27S292 20 351 40Q401 58 420 64"/>
+  </g>
+  <g fill="#467bf5">
+    <circle cx="115" cy="27" r="2.8"/>
+    <circle cx="201" cy="27" r="2.5"/>
+    <circle cx="321" cy="40" r="3" fill="#1fa5ed"/>
+  </g>
+</svg>

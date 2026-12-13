@@ -1,73 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bingnan Xiao</title>
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="icon" href="images/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css?v=2b04a4ac">
+  <script src="theme.js"></script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner wrapper">
+      <a class="site-title" href="index.html">
+        <img src="images/mark.svg" width="34" height="34" alt="">
+        Bingnan Xiao
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="publications.html">Publications</a>
+        <a href="education.html">Education</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme" hidden>
+        <svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 14.6a9.1 9.1 0 0 1-11.4-11.4 9 9 0 1 0 11.4 11.4Z"/></svg>
+        <svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 1.8v2.4m0 15.6v2.4M1.8 12h2.4m15.6 0h2.4M4.8 4.8l1.7 1.7m11 11 1.7 1.7m0-14.4-1.7 1.7m-11 11-1.7 1.7"/></svg>
+      </button>
+    </div>
+  </header>
 
-<!-- ===== Header ===== -->
-<header class="site-header">
-  <div class="header-inner">
-    <a class="site-title" href="index.html">Bingnan Xiao</a>
-    <nav class="site-nav">
-      <a href="index.html" class="active">Home</a>
-      <a href="publications.html">Publications</a>
-      <a href="education.html">Education</a>
-    </nav>
-  </div>
-</header>
-
-<!-- ===== Main ===== -->
-<div class="page-wrapper">
-  <div class="main-container">
-
-    <!-- Sidebar -->
-    <aside class="sidebar">
-      <div class="sidebar-inner">
-        <img src="images/profile.jpg" alt="Bingnan Xiao" class="profile-photo" />
+  <div class="main-container wrapper">
+    <aside class="sidebar" aria-label="Profile">
+      <img src="images/profile.jpg" alt="Bingnan Xiao" width="960" height="1282" class="profile-photo">
+      <div class="identity">
         <div class="profile-name">Bingnan Xiao</div>
-        <div class="profile-title">
-          Ph.D. Candidate<br>
-          Fudan University
-        </div>
-        <ul class="profile-links">
-          <li>
-            <span class="icon"><i class="fas fa-map-marker-alt"></i></span>
-            Shanghai, China
-          </li>
-          <li>
-            <span class="icon"><i class="fas fa-university"></i></span>
-            Fudan University
-          </li>
-          <li>
-            <span class="icon"><i class="fas fa-envelope"></i></span>
-            <a href="mailto:xbn20000224@gmail.com">Gmail</a>
-          </li>
-          <li>
-            <span class="icon"><i class="fas fa-graduation-cap"></i></span>
-            <a href="https://scholar.google.com/citations?user=vrgy3a4AAAAJ&hl=zh-CN" target="_blank">Google Scholar</a>
-          </li>
-          <li>
-            <span class="icon"><i class="fab fa-github"></i></span>
-            <a href="https://github.com/xbn20000224" target="_blank">GitHub</a>
-          </li>
-        </ul>
+        <div class="profile-title">Ph.D. Candidate</div>
+        <div class="profile-info"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 8 10-6 10 6H2Zm3 3v7m4.7-7v7m4.6-7v7m4.7-7v7M2 21h20"/></svg> Fudan University</div>
+        <div class="profile-info"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5.5-7.5 12-7.5 12S4.5 15.5 4.5 10a7.5 7.5 0 1 1 15 0Z"/><circle cx="12" cy="10" r="2.6"/></svg> Shanghai, China</div>
       </div>
+      <ul class="profile-links">
+        <li>
+          <a href="mailto:xbn20000224@gmail.com">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg>
+            Gmail
+            <svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://scholar.google.com/citations?user=vrgy3a4AAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m1.5 9 10.5-5 10.5 5L12 14 1.5 9Zm4 2.2v5.5Q12 22 18.5 16.7v-5.5m3.5-2v7"/></svg>
+            Google Scholar
+            <svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/xbn20000224" target="_blank" rel="noopener">
+            <img class="icon" src="images/github.svg" alt="" width="18" height="18">
+            GitHub
+            <svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+          </a>
+        </li>
+      </ul>
     </aside>
 
-    <!-- Content -->
-    <main class="content">
+    <main class="content" id="main">
+      <h1>About Me</h1>
 
       <!-- Bio -->
       <section class="bio-section">
         <p>
           Welcome! I am <strong>Bingnan Xiao</strong>, a Ph.D. candidate (Excellence Doctoral Program) in the
           School of Information Science and Engineering at <strong>Fudan University</strong>, advised by
-          <a href="https://scholar.google.com/citations?user=bQBku50AAAAJ&hl=zh-CN" target="_blank">Prof. Xin Wang</a> (IEEE Fellow). Before that, I received my B.Eng. in Communication Engineering from
+          <a href="https://scholar.google.com/citations?user=bQBku50AAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Prof. Xin Wang</a> (IEEE Fellow). Before that, I received my B.Eng. in Communication Engineering from
           <strong>Fudan University</strong> in 2022.
         </p>
         <p>
@@ -77,52 +80,49 @@
         <p>
           <strong>Contact me</strong> at <a href="mailto:xbn20000224@gmail.com">xbn20000224@gmail.com</a> or <a href="mailto:xbn20000224@163.com">xbn20000224@163.com</a>.
         </p>
-        <p>
-          I am actively seeking internship and full-time opportunities in <strong>LLM post-training</strong> and
-          <strong>AI agents</strong>. Please feel free to get in touch!
+        <p class="opportunities">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2.5"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M2 12q10 4 20 0m-10 1v3"/></svg>
+          <span>I am actively seeking internship and full-time opportunities in <strong>LLM post-training</strong> and
+          <strong>AI agents</strong>. Please feel free to get in touch!</span>
         </p>
       </section>
 
       <!-- Research Interests -->
       <h2>Research Interests</h2>
       <div class="interest-tags">
-        <span class="interest-tag">Agentic AI</span>
-        <span class="interest-tag">Federated Optimization</span>
+        <span class="interest-tag"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5Zm-9 5 9 5 9-5M12 12v10M7.5 4.5l9 5"/></svg> Agentic AI</span>
+        <span class="interest-tag"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="18" r="3"/><circle cx="19" cy="18" r="3"/><path d="m10.5 8-4 7M8 18h8M13.5 8l4 7"/></svg> Federated Optimization</span>
       </div>
 
       <!-- News -->
       <h2>Recent Updates</h2>
       <ul class="news-list">
         <li>
-          <span class="news-date">06/2026.</span>
+          <time class="news-date" datetime="2026-06">Jun 2026</time>
           <span>Started a new internship at Ant Group (Ant Star Plan A Program), focusing on Agentic Continued Pretraining.</span>
         </li>
         <li>
-          <span class="news-date">04/2026.</span>
+          <time class="news-date" datetime="2026-04">Apr 2026</time>
           <span>Started an internship at ByteDance, focusing on algorithm optimization in intelligent customer service agents.</span>
         </li>
         <li>
-          <span class="news-date">10/2025.</span>
+          <time class="news-date" datetime="2025-10">Oct 2025</time>
           <span>Started research collaboration at SUTD, supported by CSC, working on Agentic AI for wireless resource allocation.</span>
         </li>
         <li>
-          <span class="news-date">07/2025.</span>
+          <time class="news-date" datetime="2025-07">Jul 2025</time>
           <span>Our paper <em>"Federated Learning with Adjustable Learning Rates for Resource-Constrained Wireless Networks"</em> received the <strong>Best Paper Award</strong> at the 10th IEEE International Conference on Computer and Communication Systems (ICCCS 2025).</span>
         </li>
         <li>
-          <span class="news-date">04/2025.</span>
+          <time class="news-date" datetime="2025-04">Apr 2025</time>
           <span>Our paper <em>"FLARE: A New Federated Learning Framework with Adjustable Learning Rates over Resource-Constrained Wireless Networks"</em> was accepted to <strong>IEEE Transactions on Wireless Communications</strong> (SCI Q1 Top).</span>
         </li>
       </ul>
-
     </main>
   </div>
-
-  <!-- Footer -->
-  <footer class="site-footer">
-    <p>&copy; 2025 Bingnan Xiao &mdash; Fudan University &mdash; Built with HTML &amp; CSS</p>
+  <footer class="site-footer wrapper">
+    <span>&copy; 2025 Bingnan Xiao</span>
+    <span>Fudan University</span>
   </footer>
-</div>
-
 </body>
 </html>
