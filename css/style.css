@@ -565,11 +565,18 @@ p, .news-list li, .edu-item, .pub-item { text-wrap: pretty; }
   .pub-links a { min-height: 2.5rem; padding-inline: .9rem; }
 }
 
+@media (max-width: 30rem) {
+  .profile-links {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 @media (max-width: 22.5rem) {
   .sidebar { gap: .9rem; }
   .profile-title { margin-bottom: .48rem; }
   .profile-info { font-size: .88rem; }
-  .profile-links a { flex-direction: column; gap: .3rem; font-size: .9rem; min-width: 2.75rem; }
+  .profile-links a { gap: .3rem; font-size: .9rem; }
   .profile-photo { aspect-ratio: 3 / 4; }
   .interest-tags { gap: .55rem; }
   .opportunities .icon { display: none; }
