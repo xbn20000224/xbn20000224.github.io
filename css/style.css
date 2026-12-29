@@ -508,6 +508,10 @@ p, .news-list li, .edu-item, .pub-item { text-wrap: pretty; }
   .profile-links a { min-height: 2.8rem; }
 }
 
+@media (max-width: 45rem) {
+  .site-nav { gap: 1rem; }
+}
+
 @media (max-width: 42rem) {
   .header-inner {
     flex-wrap: wrap;
@@ -580,6 +584,7 @@ p, .news-list li, .edu-item, .pub-item { text-wrap: pretty; }
   .profile-photo { aspect-ratio: 3 / 4; }
   .interest-tags { gap: .55rem; }
   .opportunities .icon { display: none; }
+  .site-nav { gap: .3rem; }
   .site-nav a { font-size: .95rem; }
   .site-footer { flex-direction: column; }
 }
